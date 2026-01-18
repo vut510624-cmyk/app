@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Upload ảnh + LocalStorage</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+        padding: 20px;
+      }
+
+      .upload-box {
+        background: #fff;
+        padding: 20px;
+        max-width: 400px;
+        margin: auto;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      button {
+        padding: 10px 15px;
+        background: #007bff;
+        border: none;
+        color: #fff;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .gallery {
+        margin-top: 30px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 10px;
+      }
+
+      .gallery img {
+        width: 100%;
+        border-radius: 5px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="upload-box">
+      <h2>Upload ảnh</h2>
+      <input type="file" id="fileInput" accept="image/*" /><br /><br />
+      <button onclick="uploadImage()">Upload</button>
+    </div>
+
+    <h3>📸 Ảnh đã upload</h3>
+    <div class="gallery" id="gallery"></div>
+
+    <script>
+      const CLOUD_NAME = "dgwsdudb0";
+      const UPLOAD_PRESET = "laulkkdc";
+
+      // Khi load trang → hiển thị ảnh đã lưu
+      window.onload = loadImages;
+
+      function uploadImage() {
+        const file = document.getElementById("fileInput").files[0];
+        if (!file) {
+          alert("Chọn ảnh trước!");
+          return;
+        }
+
+        const formData = new FormData();
+        formData.append("file", file);
+        formData.append("upload_preset", UPLOAD_PRESET);
+
+        fetch(`https://api.cloudinary.com/v1_1/${CLOUD_NAME}/image/upload`, {
+          method: "POST",
+          body: formData,
+        })
+          .then((res) => res.json())
+          .then((data) => {
+            if (data.secure_url) {
+              saveToLocalStorage(data.secure_url);
+              addImage(data.secure_url);
+            }
+          })
+          .catch((err) => console.error(err));
+      }
+
+      // Lưu link ảnh
+      function saveToLocalStorage(url) {
+        let images = JSON.parse(localStorage.getItem("images")) || [];
+        images.unshift(url);
+        localStorage.setItem("images", JSON.stringify(images));
+      }
+
+      // Load ảnh từ localStorage
+      function loadImages() {
+        let images = JSON.parse(localStorage.getItem("images")) || [];
+        images.forEach((url) => addImage(url));
+      }
+
+      // Thêm ảnh vào gallery
+      function addImage(url) {
+        const img = document.createElement("img");
+        img.src = url;
+        document.getElementById("gallery").prepend(img);
+      }
+    </script>
+  </body>
+</html>

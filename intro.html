@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PhotoVault - Giải Pháp Lưu Trữ Ảnh Thông Minh & An Toàn</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="intro.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://cdn-icons-png.flaticon.com/512/1042/1042339.png"
+    />
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-content">
+        <div class="loader">
+          <div class="loader-circle"></div>
+          <div class="loader-text">PhotoVault</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <div class="logo">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <span>PhotoVault</span>
+          </div>
+        </div>
+
+        <div class="nav-menu">
+          <a href="#features" class="nav-link">Tính Năng</a>
+          <a href="#technology" class="nav-link">Công Nghệ</a>
+          <a href="#security" class="nav-link">Bảo Mật</a>
+          <a href="#pricing" class="nav-link">Bảng Giá</a>
+          <a href="#contact" class="nav-link">Liên Hệ</a>
+        </div>
+
+        <div class="nav-actions">
+          <a href="index.html" class="btn btn-login">
+            <i class="fas fa-sign-in-alt"></i>
+            <span>Vào Ứng Dụng</span>
+          </a>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+          <div class="logo">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <span>PhotoVault</span>
+          </div>
+          <button class="close-menu" id="closeMenu">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="mobile-menu-links">
+          <a href="#hero" class="mobile-link">
+            <i class="fas fa-home"></i>
+            <span>Trang Chủ</span>
+          </a>
+          <a href="#features" class="mobile-link">
+            <i class="fas fa-star"></i>
+            <span>Tính Năng</span>
+          </a>
+          <a href="#technology" class="mobile-link">
+            <i class="fas fa-microchip"></i>
+            <span>Công Nghệ</span>
+          </a>
+          <a href="#security" class="mobile-link">
+            <i class="fas fa-shield-alt"></i>
+            <span>Bảo Mật</span>
+          </a>
+          <a href="#pricing" class="mobile-link">
+            <i class="fas fa-tag"></i>
+            <span>Bảng Giá</span>
+          </a>
+          <a href="dashboard.html" class="mobile-link btn-mobile">
+            <i class="fas fa-rocket"></i>
+            <span></span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span><i class="fas fa-crown"></i> Giải Pháp Hàng Đầu</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-line">Lưu Trữ Ảnh</span>
+            <span class="title-line highlight">
+              <span class="highlight-text">An Toàn Tuyệt Đối</span>
+              <span class="highlight-bg"></span>
+            </span>
+            <span class="title-line">Với PhotoVault</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Nền tảng lưu trữ đám mây thông minh với mã hóa tiên tiến, giúp bạn
+            bảo vệ những khoảnh khắc quý giá một cách hoàn hảo nhất.
+          </p>
+
+          <div class="hero-cta">
+            <a href="index.html" class="btn btn-primary btn-lg">
+              <i class="fas fa-rocket"></i>
+              <span>Dùng Thử Miễn Phí</span>
+            </a>
+            <a href="#features" class="btn btn-outline btn-lg">
+              <i class="fas fa-play-circle"></i>
+              <span>Xem Tính Năng</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-count="10000">0</div>
+              <div class="stat-label">Người Dùng Tin Tưởng</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="500">0</div>
+              <div class="stat-label">TB Dữ Liệu Đã Lưu</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-count="999">99.9</div>
+              <div class="stat-label">% Thời Gian Hoạt Động</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-container">
+            <div class="dashboard-preview">
+              <div class="dashboard-header">
+                <div class="dashboard-tabs">
+                  <span class="tab active">Thư Viện</span>
+                  <span class="tab">Album</span>
+                  <span class="tab">Đã Chia Sẻ</span>
+                </div>
+                <div class="dashboard-search">
+                  <i class="fas fa-search"></i>
+                </div>
+              </div>
+              <div class="dashboard-content">
+                <div class="image-grid">
+                  <div class="grid-item" style="--delay: 0s">
+                    <div class="item-image"></div>
+                    <div class="item-info">
+                      <span>Ảnh gia đình.jpg</span>
+                      <small>2.4 MB • Hôm nay</small>
+                    </div>
+                  </div>
+                  <div class="grid-item" style="--delay: 0.2s">
+                    <div class="item-image"></div>
+                    <div class="item-info">
+                      <span>Kỳ nghỉ hè.png</span>
+                      <small>3.1 MB • 2 ngày trước</small>
+                    </div>
+                  </div>
+                  <div class="grid-item" style="--delay: 0.4s">
+                    <div class="item-image"></div>
+                    <div class="item-info">
+                      <span>Hội nghị.pdf</span>
+                      <small>5.7 MB • Tuần trước</small>
+                    </div>
+                  </div>
+                </div>
+                <div class="dashboard-stats">
+                  <div class="stat-card">
+                    <i class="fas fa-images"></i>
+                    <div>
+                      <h4>1,247 Ảnh</h4>
+                      <p>Tổng số ảnh</p>
+                    </div>
+                  </div>
+                  <div class="stat-card">
+                    <i class="fas fa-hdd"></i>
+                    <div>
+                      <h4>15.2 GB</h4>
+                      <p>Đã sử dụng</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-elements">
+              <div class="floating-card security" style="--delay: 0s">
+                <i class="fas fa-shield-alt"></i>
+                <span>Mã Hóa AES-256</span>
+              </div>
+              <div class="floating-card sync" style="--delay: 0.5s">
+                <i class="fas fa-sync-alt"></i>
+                <span>Đồng Bộ Đa Thiết Bị</span>
+              </div>
+              <div class="floating-card backup" style="--delay: 1s">
+                <i class="fas fa-cloud"></i>
+                <span>Sao Lưu Tự Động</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator">
+        <span>Cuộn để khám phá</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="title-prefix">//</span>
+            Tính Năng Nổi Bật
+            <span class="title-suffix">//</span>
+          </h2>
+          <p class="section-subtitle">
+            PhotoVault cung cấp đầy đủ công cụ bạn cần để quản lý ảnh một cách
+            chuyên nghiệp
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card" data-aos="fade-up">
+            <div class="feature-icon">
+              <i class="fas fa-lock"></i>
+            </div>
+            <h3 class="feature-title">Bảo Mật Cấp Độ Quân Sự</h3>
+            <p class="feature-description">
+              Mã hóa đầu cuối AES-256, xác thực hai yếu tố và kiểm soát truy cập
+              chi tiết. Dữ liệu của bạn luôn được bảo vệ an toàn.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Mã hóa toàn bộ dữ liệu</li>
+              <li><i class="fas fa-check"></i> Xác thực 2FA</li>
+              <li><i class="fas fa-check"></i> Zero-knowledge encryption</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-icon">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h3 class="feature-title">AI Phân Loại Thông Minh</h3>
+            <p class="feature-description">
+              Trí tuệ nhân tạo tự động phân loại ảnh theo người, địa điểm, sự
+              kiện. Tìm kiếm ảnh cực nhanh với công nghệ nhận diện hình ảnh.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Nhận diện khuôn mặt</li>
+              <li><i class="fas fa-check"></i> Phân tích nội dung</li>
+              <li><i class="fas fa-check"></i> Tự động gắn thẻ</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-icon">
+              <i class="fas fa-sync-alt"></i>
+            </div>
+            <h3 class="feature-title">Đồng Bộ Đa Nền Tảng</h3>
+            <p class="feature-description">
+              Truy cập ảnh từ bất kỳ thiết bị nào. Đồng bộ tự động giữa điện
+              thoại, máy tính và tablet với tốc độ cao.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> iOS & Android</li>
+              <li><i class="fas fa-check"></i> Windows & macOS</li>
+              <li><i class="fas fa-check"></i> Ứng dụng web</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-icon">
+              <i class="fas fa-share-alt"></i>
+            </div>
+            <h3 class="feature-title">Chia Sẻ Thông Minh</h3>
+            <p class="feature-description">
+              Chia sẻ ảnh với liên kết có mật khẩu, thời hạn truy cập. Kiểm soát
+              quyền xem, tải xuống và chỉnh sửa chi tiết.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Liên kết bảo mật</li>
+              <li><i class="fas fa-check"></i> Hạn chế thời gian</li>
+              <li><i class="fas fa-check"></i> Kiểm soát quyền</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-icon">
+              <i class="fas fa-compress-alt"></i>
+            </div>
+            <h3 class="feature-title">Nén Thông Minh</h3>
+            <p class="feature-description">
+              Tối ưu hóa dung lượng ảnh mà không làm giảm chất lượng. Tiết kiệm
+              đến 70% dung lượng lưu trữ với công nghệ nén tiên tiến.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> Giữ nguyên chất lượng</li>
+              <li><i class="fas fa-check"></i> Nén thông minh</li>
+              <li><i class="fas fa-check"></i> Tối ưu hóa tự động</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-icon">
+              <i class="fas fa-history"></i>
+            </div>
+            <h3 class="feature-title">Lịch Sử Phiên Bản</h3>
+            <p class="feature-description">
+              Lưu trữ mọi phiên bản của ảnh. Khôi phục ảnh gốc bất kỳ lúc nào.
+              Theo dõi lịch sử chỉnh sửa chi tiết.
+            </p>
+            <ul class="feature-list">
+              <li><i class="fas fa-check"></i> 30 ngày lịch sử</li>
+              <li><i class="fas fa-check"></i> Khôi phục không giới hạn</li>
+              <li><i class="fas fa-check"></i> Theo dõi thay đổi</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="features-cta">
+          <a href="dashboard.html" class="btn btn-primary btn-xl">
+            <i class="fas fa-bolt"></i>
+            <span>Trải Nghiệm Tất Cả Tính Năng</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="title-prefix">//</span>
+            Công Nghệ Tiên Tiến
+            <span class="title-suffix">//</span>
+          </h2>
+          <p class="section-subtitle">
+            Được xây dựng trên nền tảng công nghệ hiện đại nhất
+          </p>
+        </div>
+
+        <div class="tech-showcase">
+          <div class="tech-visual" data-aos="fade-right">
+            <div class="tech-architecture">
+              <div class="layer frontend">
+                <div class="layer-title">
+                  <i class="fas fa-desktop"></i>
+                  <span>Frontend</span>
+                </div>
+                <div class="layer-tech">
+                  <span>Vue.js 3</span>
+                  <span>TypeScript</span>
+                  <span>WebGL</span>
+                </div>
+              </div>
+
+              <div class="layer backend">
+                <div class="layer-title">
+                  <i class="fas fa-server"></i>
+                  <span>Backend</span>
+                </div>
+                <div class="layer-tech">
+                  <span>Node.js</span>
+                  <span>GraphQL</span>
+                  <span>Redis</span>
+                </div>
+              </div>
+
+              <div class="layer storage">
+                <div class="layer-title">
+                  <i class="fas fa-database"></i>
+                  <span>Storage</span>
+                </div>
+                <div class="layer-tech">
+                  <span>AWS S3</span>
+                  <span>CDN Global</span>
+                  <span>RAID 10</span>
+                </div>
+              </div>
+
+              <div class="layer security">
+                <div class="layer-title">
+                  <i class="fas fa-shield-alt"></i>
+                  <span>Security</span>
+                </div>
+                <div class="layer-tech">
+                  <span>AES-256</span>
+                  <span>SSL/TLS</span>
+                  <span>2FA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-details" data-aos="fade-left">
+            <div class="tech-stats">
+              <div class="tech-stat">
+                <div class="stat-number">50ms</div>
+                <div class="stat-label">Thời gian phản hồi trung bình</div>
+              </div>
+              <div class="tech-stat">
+                <div class="stat-number">99.99%</div>
+                <div class="stat-label">Độ sẵn sàng dịch vụ</div>
+              </div>
+              <div class="tech-stat">
+                <div class="stat-number">10Gbps</div>
+                <div class="stat-label">Băng thông mỗi server</div>
+              </div>
+            </div>
+
+            <div class="tech-features">
+              <div class="tech-feature">
+                <i class="fas fa-bolt"></i>
+                <div>
+                  <h4>Tốc Độ Siêu Nhanh</h4>
+                  <p>
+                    Tải lên và tải xuống với tốc độ tối đa nhờ mạng lưới CDN
+                    toàn cầu với 150+ edge locations.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-feature">
+                <i class="fas fa-infinity"></i>
+                <div>
+                  <h4>Khả Năng Mở Rộng Vô Hạn</h4>
+                  <p>
+                    Kiến trúc microservices cho phép mở rộng không giới hạn theo
+                    nhu cầu người dùng.
+                  </p>
+                </div>
+              </div>
+
+              <div class="tech-feature">
+                <i class="fas fa-globe"></i>
+                <div>
+                  <h4>Phục Vụ Toàn Cầu</h4>
+                  <p>
+                    Data centers đặt tại 12 quốc gia, đảm bảo tốc độ truy cập
+                    nhanh nhất cho mọi khu vực.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="security-section" id="security">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="title-prefix">//</span>
+            Bảo Mật Hàng Đầu
+            <span class="title-suffix">//</span>
+          </h2>
+          <p class="section-subtitle">
+            Chúng tôi đặt bảo mật làm ưu tiên hàng đầu
+          </p>
+        </div>
+
+        <div class="security-showcase">
+          <div class="security-cards">
+            <div class="security-card" data-aos="zoom-in">
+              <div class="security-icon">
+                <i class="fas fa-lock"></i>
+              </div>
+              <h3>Mã Hóa Đầu Cuối</h3>
+              <p>
+                Dữ liệu được mã hóa ngay trên thiết bị của bạn trước khi gửi lên
+                server.
+              </p>
+              <div class="security-level">
+                <span class="level-label">Cấp độ: </span>
+                <span class="level-value">Quân sự</span>
+              </div>
+            </div>
+
+            <div class="security-card" data-aos="zoom-in" data-aos-delay="100">
+              <div class="security-icon">
+                <i class="fas fa-user-shield"></i>
+              </div>
+              <h3>Zero-Knowledge</h3>
+              <p>
+                Chúng tôi không thể truy cập vào dữ liệu của bạn. Chỉ bạn mới có
+                key giải mã.
+              </p>
+              <div class="security-level">
+                <span class="level-label">Privacy: </span>
+                <span class="level-value">Tuyệt đối</span>
+              </div>
+            </div>
+
+            <div class="security-card" data-aos="zoom-in" data-aos-delay="200">
+              <div class="security-icon">
+                <i class="fas fa-clipboard-check"></i>
+              </div>
+              <h3>Tuân Thủ Tiêu Chuẩn</h3>
+              <p>
+                Đạt chứng chỉ ISO 27001, GDPR, HIPAA và các tiêu chuẩn bảo mật
+                quốc tế.
+              </p>
+              <div class="security-level">
+                <span class="level-label">Certified: </span>
+                <span class="level-value">ISO 27001</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="security-visual" data-aos="fade-left">
+            <div class="encryption-animation">
+              <div class="data-source">
+                <div class="data-icon">
+                  <i class="fas fa-image"></i>
+                </div>
+                <div class="data-text">Dữ liệu ảnh gốc</div>
+              </div>
+
+              <div class="encryption-process">
+                <div class="process-step">
+                  <i class="fas fa-key"></i>
+                  <span>Key Generation</span>
+                </div>
+                <div class="process-step">
+                  <i class="fas fa-lock"></i>
+                  <span>AES-256 Encryption</span>
+                </div>
+                <div class="process-step">
+                  <i class="fas fa-shield-alt"></i>
+                  <span>Secure Transmission</span>
+                </div>
+              </div>
+
+              <div class="data-destination">
+                <div class="data-icon encrypted">
+                  <i class="fas fa-lock"></i>
+                </div>
+                <div class="data-text">Dữ liệu đã mã hóa an toàn</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="security-partners">
+          <h3>Được tin dùng bởi</h3>
+          <div class="partners-grid">
+            <div class="partner">
+              <i class="fas fa-university"></i>
+              <span>Ngân hàng Techcombank</span>
+            </div>
+            <div class="partner">
+              <i class="fas fa-graduation-cap"></i>
+              <span>ĐH Bách Khoa Hà Nội</span>
+            </div>
+            <div class="partner">
+              <i class="fas fa-hospital"></i>
+              <span>Bệnh viện Vinmec</span>
+            </div>
+            <div class="partner">
+              <i class="fas fa-building"></i>
+              <span>Tập đoàn Vingroup</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="title-prefix">//</span>
+            Chọn Gói Phù Hợp
+            <span class="title-suffix">//</span>
+          </h2>
+          <p class="section-subtitle">
+            Linh hoạt lựa chọn gói dịch vụ phù hợp với nhu cầu của bạn
+          </p>
+        </div>
+
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-period="monthly">
+            Thanh toán hàng tháng
+          </button>
+          <button class="pricing-tab" data-period="yearly">
+            Thanh toán hàng năm
+            <span class="discount-badge">Tiết kiệm 20%</span>
+          </button>
+        </div>
+
+        <div class="pricing-cards">
+          <div class="pricing-card" data-aos="fade-up">
+            <div class="card-header">
+              <h3 class="plan-name">Miễn Phí</h3>
+              <div class="plan-price">
+                <span class="price">0đ</span>
+                <span class="period">/tháng</span>
+              </div>
+              <p class="plan-description">Dùng thử cho cá nhân</p>
+            </div>
+
+            <div class="card-features">
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>5GB dung lượng lưu trữ</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Tải lên tối đa 100MB/ảnh</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Đồng bộ 1 thiết bị</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Bảo mật cơ bản</span>
+              </div>
+              <div class="feature disabled">
+                <i class="fas fa-times"></i>
+                <span>AI phân loại ảnh</span>
+              </div>
+              <div class="feature disabled">
+                <i class="fas fa-times"></i>
+                <span>Chia sẻ nâng cao</span>
+              </div>
+            </div>
+
+            <a href="index.html" class="btn btn-outline btn-block">
+              <i class="fas fa-rocket"></i>
+              <span>Bắt Đầu Miễn Phí</span>
+            </a>
+          </div>
+
+          <div
+            class="pricing-card popular"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="popular-badge">
+              <i class="fas fa-crown"></i>
+              <span>Phổ Biến Nhất</span>
+            </div>
+
+            <div class="card-header">
+              <h3 class="plan-name">Cá Nhân Pro</h3>
+              <div class="plan-price">
+                <span class="price">99.000đ</span>
+                <span class="period">/tháng</span>
+              </div>
+              <p class="plan-description">Hoàn hảo cho cá nhân</p>
+            </div>
+
+            <div class="card-features">
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>100GB dung lượng lưu trữ</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Tải lên tối đa 2GB/ảnh</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Đồng bộ 5 thiết bị</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Bảo mật nâng cao</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>AI phân loại ảnh</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Chia sẻ nâng cao</span>
+              </div>
+            </div>
+
+            <a href="index.html" class="btn btn-primary btn-block">
+              <i class="fas fa-bolt"></i>
+              <span>Nâng Cấp Ngay</span>
+            </a>
+          </div>
+
+          <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="card-header">
+              <h3 class="plan-name">Doanh Nghiệp</h3>
+              <div class="plan-price">
+                <span class="price">Liên hệ</span>
+                <span class="period">/tùy chỉnh</span>
+              </div>
+              <p class="plan-description">Giải pháp cho doanh nghiệp</p>
+            </div>
+
+            <div class="card-features">
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Dung lượng không giới hạn</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Tải lên không giới hạn</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Đồng bộ không giới hạn</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Bảo mật cấp độ quân sự</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>AI phân loại nâng cao</span>
+              </div>
+              <div class="feature">
+                <i class="fas fa-check"></i>
+                <span>Quản lý nhóm và phân quyền</span>
+              </div>
+            </div>
+
+            <a href="#contact" class="btn btn-outline btn-block">
+              <i class="fas fa-headset"></i>
+              <span>Liên Hệ Tư Vấn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pricing-notes">
+          <div class="note">
+            <i class="fas fa-sync-alt"></i>
+            <p>
+              <strong>Hoàn tiền trong 30 ngày:</strong> Nếu không hài lòng với
+              dịch vụ
+            </p>
+          </div>
+          <div class="note">
+            <i class="fas fa-shield-alt"></i>
+            <p>
+              <strong>Bảo mật đảm bảo:</strong> Tuân thủ mọi tiêu chuẩn bảo mật
+              quốc tế
+            </p>
+          </div>
+          <div class="note">
+            <i class="fas fa-life-ring"></i>
+            <p>
+              <strong>Hỗ trợ 24/7:</strong> Đội ngũ kỹ thuật luôn sẵn sàng hỗ
+              trợ
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+      <div class="cta-container">
+        <div class="cta-content" data-aos="fade-up">
+          <h2 class="cta-title">Sẵn sàng bảo vệ khoảnh khắc của bạn?</h2>
+          <p class="cta-subtitle">
+            Tham gia cùng 10.000+ người dùng đã tin tưởng PhotoVault
+          </p>
+
+          <div class="cta-form">
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Nhập email của bạn"
+                class="form-input"
+              />
+              <button class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                <span>Bắt Đầu Miễn Phí</span>
+              </button>
+            </div>
+            <p class="form-note">
+              <i class="fas fa-lock"></i>
+              Thông tin của bạn được bảo mật tuyệt đối
+            </p>
+          </div>
+
+          <div class="cta-stats">
+            <div class="stat">
+              <div class="stat-number">10.000+</div>
+              <div class="stat-label">Người dùng hài lòng</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">500TB+</div>
+              <div class="stat-label">Dữ liệu được bảo vệ</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Hỗ trợ kỹ thuật</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <div class="logo">
+              <i class="fas fa-cloud-upload-alt"></i>
+              <span>PhotoVault</span>
+            </div>
+            <p class="brand-description">
+              Nền tảng lưu trữ ảnh thông minh với công nghệ bảo mật hàng đầu.
+              Bảo vệ khoảnh khắc của bạn một cách hoàn hảo.
+            </p>
+
+            <div class="social-links">
+              <a href="#" class="social-link">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div class="link-group">
+              <h4>Sản Phẩm</h4>
+              <a href="#">Cá nhân</a>
+              <a href="#">Doanh nghiệp</a>
+              <a href="#">Giáo dục</a>
+              <a href="#">API</a>
+            </div>
+
+            <div class="link-group">
+              <h4>Tính Năng</h4>
+              <a href="#">Bảo mật</a>
+              <a href="#">Đồng bộ</a>
+              <a href="#">Chia sẻ</a>
+              <a href="#">AI phân loại</a>
+            </div>
+
+            <div class="link-group">
+              <h4>Tài Nguyên</h4>
+              <a href="#">Tài liệu</a>
+              <a href="#">Hướng dẫn</a>
+              <a href="#">Blog</a>
+              <a href="#">FAQ</a>
+            </div>
+
+            <div class="link-group">
+              <h4>Công Ty</h4>
+              <a href="#">Về chúng tôi</a>
+              <a href="#">Tuyển dụng</a>
+              <a href="#">Liên hệ</a>
+              <a href="#">Báo chí</a>
+            </div>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Liên Hệ</h4>
+            <div class="contact-info">
+              <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Tòa nhà CEO Tower, 285 Cầu Giấy, Hà Nội</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>+84 24 1234 5678</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>support@photovault.com</span>
+              </div>
+            </div>
+
+            <div class="newsletter">
+              <h5>Đăng ký nhận bản tin</h5>
+              <div class="newsletter-form">
+                <input type="email" placeholder="Email của bạn" />
+                <button class="btn-subscribe">
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="copyright">
+            <p>&copy; 2023 PhotoVault. Tất cả các quyền được bảo lưu.</p>
+            <div class="legal-links">
+              <a href="#">Điều khoản sử dụng</a>
+              <a href="#">Chính sách bảo mật</a>
+              <a href="#">Cookie</a>
+              <a href="#">Sitemap</a>
+            </div>
+          </div>
+
+          <div class="tech-badges">
+            <div class="badge">
+              <i class="fas fa-shield-alt"></i>
+              <span>SSL Secured</span>
+            </div>
+            <div class="badge">
+              <i class="fas fa-lock"></i>
+              <span>GDPR Compliant</span>
+            </div>
+            <div class="badge">
+              <i class="fas fa-certificate"></i>
+              <span>ISO 27001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="intro.js"></script>
+  </body>
+</html>

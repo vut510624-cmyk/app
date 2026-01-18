@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng Ký - PhotoVault | Lưu trữ ảnh chuyên nghiệp</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="registration-wrapper">
+        <!-- Logo và thông tin bên trái -->
+        <div class="registration-left">
+          <div class="logo">
+            <i class="fas fa-camera-retro"></i>
+            <h1>PhotoVault</h1>
+          </div>
+          <div class="features">
+            <h2>Khám phá thế giới lưu trữ ảnh chuyên nghiệp</h2>
+            <div class="feature-item">
+              <i class="fas fa-cloud-upload-alt"></i>
+              <div>
+                <h3>Lưu trữ không giới hạn</h3>
+                <p>
+                  Upload và lưu trữ ảnh với dung lượng cao, chất lượng gốc được
+                  bảo toàn.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-shield-alt"></i>
+              <div>
+                <h3>Bảo mật tuyệt đối</h3>
+                <p>
+                  Ảnh của bạn được mã hóa và bảo vệ với công nghệ tiên tiến
+                  nhất.
+                </p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-sync-alt"></i>
+              <div>
+                <h3>Đồng bộ đa nền tảng</h3>
+                <p>Truy cập ảnh từ bất kỳ thiết bị nào, mọi lúc, mọi nơi.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-photo-video"></i>
+              <div>
+                <h3>Tổ chức thông minh</h3>
+                <p>
+                  Sắp xếp ảnh theo album, thẻ tag và công nghệ nhận diện khuôn
+                  mặt.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form đăng ký bên phải -->
+        <div class="registration-right">
+          <div class="form-container">
+            <div class="form-header">
+              <h2>Tạo tài khoản mới</h2>
+              <p>Đăng ký để bắt đầu lưu trữ ảnh của bạn một cách an toàn</p>
+            </div>
+
+            <form id="registrationForm">
+              <div class="form-group">
+                <label for="fullName">Họ và tên *</label>
+                <div class="input-with-icon">
+                  <i class="fas fa-user"></i>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="fullName"
+                    placeholder="Nhập họ và tên đầy đủ"
+                    required
+                  />
+                </div>
+                <div class="error-message" id="fullNameError"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <div class="input-with-icon">
+                  <i class="fas fa-envelope"></i>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="email@example.com"
+                    required
+                  />
+                </div>
+                <div class="error-message" id="emailError"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Số điện thoại</label>
+                <div class="input-with-icon">
+                  <i class="fas fa-phone"></i>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Số điện thoại (tùy chọn)"
+                  />
+                </div>
+                <div class="error-message" id="phoneError"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="password">Mật khẩu *</label>
+                <div class="input-with-icon">
+                  <i class="fas fa-lock"></i>
+                  <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Tạo mật khẩu mạnh"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="toggle-password"
+                    id="togglePassword"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+                <div class="password-strength" id="passwordStrength">
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                  <div class="strength-bar"></div>
+                </div>
+                <div class="error-message" id="passwordError"></div>
+                <div class="password-requirements">
+                  <p>Mật khẩu phải có ít nhất:</p>
+                  <ul>
+                    <li id="req-length">8 ký tự</li>
+                    <li id="req-uppercase">1 chữ hoa</li>
+                    <li id="req-lowercase">1 chữ thường</li>
+                    <li id="req-number">1 số</li>
+                    <li id="req-special">1 ký tự đặc biệt</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="confirmPassword">Xác nhận mật khẩu *</label>
+                <div class="input-with-icon">
+                  <i class="fas fa-lock"></i>
+                  <input
+                    type="password"
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    placeholder="Nhập lại mật khẩu"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="toggle-password"
+                    id="toggleConfirmPassword"
+                  >
+                    <i class="fas fa-eye"></i>
+                  </button>
+                </div>
+                <div class="error-message" id="confirmPasswordError"></div>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required />
+                <label for="terms"
+                  >Tôi đồng ý với <a href="#">Điều khoản dịch vụ</a> và
+                  <a href="#">Chính sách bảo mật</a> của PhotoVault *</label
+                >
+              </div>
+
+              <div class="form-group checkbox-group">
+                <input type="checkbox" id="newsletter" name="newsletter" />
+                <label for="newsletter"
+                  >Đăng ký nhận bản tin và khuyến mãi đặc biệt từ
+                  PhotoVault</label
+                >
+              </div>
+
+              <button type="submit" class="submit-btn" id="submitBtn">
+                <span class="btn-text">Tạo tài khoản</span>
+                <span class="btn-loader"
+                  ><i class="fas fa-spinner fa-spin"></i
+                ></span>
+              </button>
+
+              <div class="divider">
+                <span>Hoặc đăng ký với</span>
+              </div>
+
+              <div class="social-login">
+                <button type="button" class="social-btn google-btn">
+                  <i class="fab fa-google"></i> Google
+                </button>
+                <button type="button" class="social-btn facebook-btn">
+                  <i class="fab fa-facebook-f"></i> Facebook
+                </button>
+              </div>
+
+              <div class="login-link">
+                Đã có tài khoản? <a href="#">Đăng nhập ngay</a>
+              </div>
+            </form>
+          </div>
+
+          <div class="success-message" id="successMessage">
+            <div class="success-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Đăng ký thành công!</h3>
+            <p>
+              Tài khoản của bạn đã được tạo. Bạn sẽ được chuyển hướng đến trang
+              đăng nhập trong giây lát.
+            </p>
+            <div class="success-details" id="successDetails"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notification" id="notification">
+        <div class="notification-content">
+          <i class="fas fa-check-circle"></i>
+          <span id="notificationText"></span>
+        </div>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>
